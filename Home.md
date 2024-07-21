@@ -2,7 +2,7 @@
 _**Sol Naranjo Alarcón**_ -
 _**19/07/2023**_
 
-
+![Diagrama del ciclo de vida del software dividido en 3 etapas: Requisitos, diseño, codificación, pruebas, despliegue y mantenimiento](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfNK_-HEQQ87p-J6C68oC0rVPOp6UaCyhGn93kBkiNXRb0zC7Ml_IxJPP4Bi9HxYrA6RT50owI9lUMaoRdjGaN08R-2IPBLpPp3y94V3biLBJeD3O26rUadpSN6ejUraUyse1CHq4lgRo/s320/cascada.png)
  
 
 La Norma ISO 9001:2015 define los requisitos para la documentación, la planificación, la ejecución y el control de procesos relacionados con la producción de software. Esto ayuda a estandarizar los procesos en toda la organización, lo que conduce a una mayor coherencia, confiabilidad y eficiencia.
