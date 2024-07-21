@@ -5,4 +5,4 @@ Los requerimientos son una especificación del conjunto de características que 
 * Requerimientos funcionales: Son los requisitos que describen lo que debe hacer el sistema. 
 * Requerimientos no funcionales: Son los requisitos que describen cómo lo deben hacer. 
 
-Los requerimientos de software son regidos por la ley ISO-8300, que contiene un formulario donde indica la estructura adecuada de estos.
+Los requerimientos de software son regidos por la ley [IEEE-830](https://www.studocu.com/co/document/universidad-catolica-de-colombia/ingenieria-de-software/ejemplo-formato-ieee-830/5670142), que contiene un formulario donde indica la estructura adecuada de estos.
